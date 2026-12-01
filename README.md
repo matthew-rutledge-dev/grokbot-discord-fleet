@@ -38,7 +38,7 @@ Marketplace index tooling (`xai-org/plugin-marketplace`) discovers `.grok-plugin
 
 ### Grok Build marketplace install
 
-The official [xAI plugin-marketplace PR #1088](https://github.com/xai-org/plugin-marketplace/pull/1088) is still open, not merged (rechecked 2026-10-20). Until xAI merges it, use **Local/manual install** below. After it merges, install the catalog entry with:
+The official [xAI plugin-marketplace PR #1088](https://github.com/xai-org/plugin-marketplace/pull/1088) is still open, not merged. Until xAI merges it, use **Install from the self-hosted marketplace** below, or **Local/manual install**. After it merges, install the catalog entry with:
 
 ```bash
 grok plugin marketplace list
@@ -46,6 +46,17 @@ grok plugin install grokbot-discord-fleet --trust
 ```
 
 Then run **Post-clone MCP deps** (`./scripts/bootstrap-mcp.sh` or `.\scripts\bootstrap-mcp.ps1` from the installed plugin root) unless the host documents that it already ran `npm ci` and `npm run build` for plugin MCP packages. Set **plugin variables** (below) to **your** Discord bot token — not anyone else's. The marketplace entry is SHA-pinned to this repository; do not replace it with an unpinned remote.
+
+### Install from the self-hosted marketplace
+
+Until the official listing lands, you can install from the unofficial, self-hosted [grokbot-plugins](https://github.com/matthew-rutledge-dev/grokbot-plugins) marketplace:
+
+```bash
+grok plugin marketplace add matthew-rutledge-dev/grokbot-plugins
+grok plugin install grokbot-discord-fleet --trust
+```
+
+That catalog pins a specific commit, so it may trail `main`. After install, run **Post-clone MCP deps** from the plugin root unless the host already built the MCP package.
 
 ### Local/manual install
 
