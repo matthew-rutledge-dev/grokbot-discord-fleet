@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.40
+
+- **Self-hosted marketplace install.** README **Install — Grok Build** now documents installing from the unofficial, self-hosted [grokbot-plugins](https://github.com/matthew-rutledge-dev/grokbot-plugins) catalog until the official xAI marketplace listing lands.
+- No tool behavior changes. Bump manifests, MCP package, serverInfo, and Discord User-Agent to `0.3.40`.
+
 ## 0.3.39
 
 - **GrokBuild setup lives in grokbuild-grokbots.** README ("What this plugin is", channel-map note, Wake on sleep), the `discord-fleet-boundary`, `discord-fleet-bridge-setup` and `discord-wake-on-sleep` skills now cross-link [grokbuild-grokbots](https://github.com/matthew-rutledge-dev/grokbuild-grokbots) as the single source for waking or prompting a Grok Bot from Grok Build, Cursor or a script (`GROKBOTS_*` variables, roster file). The old "operators use their own send script" line is replaced by that link. Discord-only wake docs (bridge, wake on sleep, channel map, callback) stay here.
